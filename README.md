@@ -66,6 +66,3 @@ grocery sales data into meaningful business insights,
 helping businesses evaluate performance and identify
 growth opportunities.
 
-## Disclaimer
-This project is intended for educational and portfolio
-purposes and is not an official Swiggy report.
