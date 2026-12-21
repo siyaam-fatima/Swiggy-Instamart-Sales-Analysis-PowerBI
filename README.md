@@ -52,7 +52,7 @@ data-driven decision-making.
 
 ## Dashboard Preview
 
-![Dashboard Preview](images/dashboard_preview.webp)
+![Dashboard Preview](dashboard_preview.PNG)
 
 ## Business Recommendations
 - Maintain adequate stock for high-performing categories.
