@@ -51,8 +51,7 @@ data-driven decision-making.
 - Large shops recorded the highest average sales of 142.08.
 
 ## Dashboard Preview
-
-![Dashboard Preview](dashboard_preview.PNG)
+![Dashboard Preview](03_Images/dashboard_preview.PNG)
 
 ## Business Recommendations
 - Maintain adequate stock for high-performing categories.
